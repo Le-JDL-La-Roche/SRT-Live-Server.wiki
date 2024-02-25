@@ -1,1 +1,1 @@
-Welcome to the SRT-Live-Server wiki!
+Bienvenue sur le Wiki de SRT Live Server !
